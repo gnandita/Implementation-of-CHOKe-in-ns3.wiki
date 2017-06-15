@@ -10,3 +10,6 @@
 - Started coding choke-queue-disc.cc and choke-queue-disc.h 
 - Added packet filter for classifying flows
 
+### Week 2 (June 6 - June 15, 2017)
+
+- Looking into how to drop a packet from the queue at a random position. Checking whether to implement a new queue with this functionality or to add a method in drop-tail-queue.
