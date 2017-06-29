@@ -13,3 +13,8 @@
 ### Week 2 (June 6 - June 15, 2017)
 
 - Looking into how to drop a packet from the queue at a random position. Checking whether to implement a new queue with this functionality or to add a method in drop-tail-queue.
+
+### Week 3 (June 16 - June 29, 2017)
+
+- Added a new queue drop-random-queue with functions PeekRandom() and RemoveRandom()
+- Modified choke-queue-disc to use drop-random-queue
