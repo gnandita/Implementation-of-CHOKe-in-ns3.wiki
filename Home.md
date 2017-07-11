@@ -18,3 +18,9 @@
 
 - Added a new queue drop-random-queue with functions PeekRandom() and RemoveRandom()
 - Modified choke-queue-disc to use drop-random-queue
+
+### Week 4 (June 30 - July 11, 2017)
+
+- Edited ipv4-packet-filter and ipv6-packet-filter to remove choke-packet-filter. Existing fq-codel-packet-filter is used for classifying as it performs the same function as choke-packet-filter.
+- Modified drop-random-queue to remove PeekRandom() and add EnqueueRandom().
+- Added choke-queue-disc-test-suite.
